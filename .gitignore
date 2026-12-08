@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.browser-deps/
+.browser-binaries/
+tmp/
+data/raw/
+data/*.sqlite
+data/*_partial.csv
+data/browser_profile/
+
+архив/
+.cache/
